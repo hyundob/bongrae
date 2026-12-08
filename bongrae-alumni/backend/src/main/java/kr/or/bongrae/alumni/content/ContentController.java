@@ -30,7 +30,7 @@ public class ContentController {
         return Map.of(
             "officialName", "봉래초등학교 총동문회",
             "purpose", "모교 발전 및 후원사업에 기여하고 동문 상호 간의 친목 도모",
-            "office", "봉래초등학교 관내",
+            "office", "(59569) 전남 고흥군 봉래면 나로도항길 94-16, 나로문화관 1층",
             "schoolAddress", "전라남도 고흥군 봉래면 신금길 7",
             "memberTypes", List.of("정회원", "명예회원"),
             "designKeywords", List.of("고흥", "나로도", "봉래산", "바다", "우주/항공우주", "비자나무", "동백", "파랑색")
@@ -61,7 +61,8 @@ public class ContentController {
             Map.of("role", "이사", "name", "박요한", "classNo", "59"),
             Map.of("role", "이사", "name", "서한영", "classNo", "60"),
             Map.of("role", "이사", "name", "고지현", "classNo", "61"),
-            Map.of("role", "이사", "name", "최혁철", "classNo", "62")
+            Map.of("role", "이사", "name", "최혁철", "classNo", "62"),
+            Map.of("role", "이사", "name", "최혁", "classNo", "69")
         );
     }
 
@@ -71,9 +72,9 @@ public class ContentController {
             Map.of("title", "명칭", "body", "본 회는 봉래초등학교 총동문회라 하며, 이하 본 회라 칭한다."),
             Map.of("title", "목적", "body", "모교 발전 및 후원사업에 기여하고 동문 상호 간의 친목 도모를 목적으로 한다."),
             Map.of("title", "회원", "body", "회원은 정회원과 명예회원으로 한다."),
-            Map.of("title", "정회원", "body", "봉래초등학교 졸업생과 3년 이상 재학하다가 전학을 간 사람으로 한다."),
+            Map.of("title", "정회원", "body", "봉래초등학교 졸업생과 재학하다가 전학을 간 사람으로 한다."),
             Map.of("title", "명예회원", "body", "전·현직 교직원 및 모교 발전에 공헌한 사람 중 이사회 추대를 받은 사람으로 한다."),
-            Map.of("title", "임원 구성", "body", "회장, 부회장, 감사, 이사, 재무, 사무국장, 고문으로 구성한다."),
+            Map.of("title", "임원 구성", "body", "회장, 부회장, 감사, 이사, 재무, 사무국장, 고문으로 구성한다. 이사는 각 기수별로 선임한다."),
             Map.of("title", "재정", "body", "수입금은 회원의 후원금, 기부금, 찬조금, 기타 금전적 수입으로 충당한다.")
         );
     }

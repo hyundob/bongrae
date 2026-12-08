@@ -38,7 +38,8 @@ insert into executives (role_name, name, class_no, display_order) values
 ('이사', '박요한', '59', 19),
 ('이사', '서한영', '60', 20),
 ('이사', '고지현', '61', 21),
-('이사', '최혁철', '62', 22);
+('이사', '최혁철', '62', 22),
+('이사', '최혁', '69', 23);
 
 insert into boards (code, name, category, read_role, write_role, display_order) values
 ('notice', '공지사항', '알림마당', 'GUEST', 'ADMIN', 1),
